@@ -7,26 +7,37 @@
 - **Sistema usado:** Kali / Windows
 
 ## Tarea 1 · César
-- **Clave:**
-- **Mensaje en claro:**
-- **Cómo la he encontrado:**
+- **Clave:**17
+- **Mensaje en claro:** LA CRIPTOGRAFIA PROTEGE LA CONFIDENCIALIDAD DE LA INFORMACION
+- **Cómo la he encontrado:** He buscado el ROT13 bruce forte, que hacía todos los intentos posibles (25) a la vez
 
 ![tarea1](tarea1.png)
 
 ## Tarea 2 · Vigenère
-- **Mensaje en claro:**
-- **Operación usada:**
-- **¿Por qué es más difícil de romper que César?:**
+- **Mensaje en claro:** EL CIFRADO SIMETRICO USA UNA SOLA CLAVE
+- **Operación usada:** He usado el Vigenère decode
+- **¿Por qué es más difícil de romper que César?:** Por que utiliza más bits, y a mayor número de bits, es más dificil de romper con fuerza bruta
 
 ![tarea2](tarea2.png)
 
 ## Tarea 3 · Cifrado simétrico
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-5.png)
+![alt text](image.png)
 ```
 (comandos usados)
-```
-- **¿Qué algoritmo indica el archivo cifrado?:**
-- **Problema al enviarlo a otra persona:**
+gpg -c --cipher-algo AES256 confidencial_IMR.txt
+gpgconf --kill gpg-agent
+gpg -o confidencial_IMR.txt -d confidencial_IMR.txt.gpg
+cat confidencial_IMR.txt
 
+```
+![alt text](image-1.png)
+- **¿Qué algoritmo indica el archivo cifrado?:** gpg
+- **Problema al enviarlo a otra persona:**
+confidencial_IMR.txt
+2SMR-UD02-IMR
 ![tarea3](tarea3.png)
 
 ## Tarea 4 · Integridad
